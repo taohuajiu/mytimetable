@@ -1,17 +1,17 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-03 16:21",
+  "updated": "2026-12-04 06:03",
   "month_total": 14888.63,
   "month": {
     "year": 2026,
     "month": 12,
     "total_hours": 69,
     "total_money": 14888.63,
-    "done_hours": 5,
-    "done_money": 1107.23,
+    "done_hours": 7,
+    "done_money": 1532.83,
     "base_salary": 1600.0,
     "total_income": 16488.63,
-    "done_income": 2707.23,
+    "done_income": 3132.83,
     "band": {
       "count": 8,
       "money": 1440.0,
@@ -29,20 +29,6 @@
     }
   },
   "courses": [
-    {
-      "date": "2026-12-03",
-      "weekday": "星期四",
-      "time": "8:00-10:00",
-      "course": "陈柯澔九点",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-03",
-      "weekday": "星期四",
-      "time": "13:30-15:30",
-      "course": "黄锴",
-      "kind": "一对一"
-    },
     {
       "date": "2026-12-04",
       "weekday": "星期五",
@@ -140,15 +126,23 @@
       "time": "13:30-15:30",
       "course": "陈柯澔14点30分",
       "kind": "一对一"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "time": "8:00-10:00",
+      "course": "陈柯澔九点",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "time": "13:30-15:30",
+      "course": "黄锴",
+      "kind": "一对一"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-03",
-      "weekday": "星期四",
-      "count": 2,
-      "money": 439.08
-    },
     {
       "date": "2026-12-04",
       "weekday": "星期五",
@@ -176,6 +170,12 @@
     {
       "date": "2026-12-09",
       "weekday": "星期三",
+      "count": 2,
+      "money": 439.08
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "星期四",
       "count": 2,
       "money": 439.08
     }
