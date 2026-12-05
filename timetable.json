@@ -1,26 +1,26 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-05 12:12",
-  "month_total": 14888.63,
+  "updated": "2026-12-05 23:44",
+  "month_total": 14708.63,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 69,
-    "total_money": 14888.63,
-    "done_hours": 12,
-    "done_money": 2538.68,
+    "total_hours": 68,
+    "total_money": 14708.63,
+    "done_hours": 11,
+    "done_money": 2358.68,
     "base_salary": 1600.0,
-    "total_income": 16488.63,
-    "done_income": 4138.68,
+    "total_income": 16308.63,
+    "done_income": 3958.68,
     "band": {
       "count": 8,
       "money": 1440.0,
       "rate": 180.0
     },
     "one": {
-      "count": 61,
-      "money": 13448.63,
-      "rate": 220.47
+      "count": 60,
+      "money": 13268.63,
+      "rate": 221.14
     },
     "trial": {
       "count": 0,
@@ -42,13 +42,6 @@
       "time": "10:10-12:10",
       "course": "高二数学班-A1",
       "kind": "班课"
-    },
-    {
-      "date": "2026-12-05",
-      "weekday": "星期六",
-      "time": "13:30-15:30",
-      "course": "唐莎",
-      "kind": "一对一"
     },
     {
       "date": "2026-12-05",
@@ -146,8 +139,8 @@
     {
       "date": "2026-12-05",
       "weekday": "星期六",
-      "count": 5,
-      "money": 1005.85
+      "count": 4,
+      "money": 825.85
     },
     {
       "date": "2026-12-06",
