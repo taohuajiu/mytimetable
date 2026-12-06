@@ -1,26 +1,26 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-06 11:48",
-  "month_total": 14708.63,
+  "updated": "2026-12-06 22:12",
+  "month_total": 14498.63,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 68,
-    "total_money": 14708.63,
-    "done_hours": 15,
-    "done_money": 3265.35,
+    "total_hours": 67,
+    "total_money": 14498.63,
+    "done_hours": 14,
+    "done_money": 3055.35,
     "base_salary": 1600.0,
-    "total_income": 16308.63,
-    "done_income": 4865.35,
+    "total_income": 16098.63,
+    "done_income": 4655.35,
     "band": {
       "count": 8,
       "money": 1440.0,
       "rate": 180.0
     },
     "one": {
-      "count": 60,
-      "money": 13268.63,
-      "rate": 221.14
+      "count": 59,
+      "money": 13058.63,
+      "rate": 221.33
     },
     "trial": {
       "count": 0,
@@ -46,13 +46,6 @@
     {
       "date": "2026-12-06",
       "weekday": "星期日",
-      "time": "13:30-15:30",
-      "course": "吴子墨",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-06",
-      "weekday": "星期日",
       "time": "15:30-17:30",
       "course": "赵誉超",
       "kind": "一对一"
@@ -68,21 +61,14 @@
       "date": "2026-12-09",
       "weekday": "星期三",
       "time": "8:00-10:00",
-      "course": "黄锴九点",
+      "course": "陈柯澔",
       "kind": "一对一"
     },
     {
       "date": "2026-12-09",
       "weekday": "星期三",
-      "time": "13:30-15:30",
-      "course": "陈柯澔14点30分",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-10",
-      "weekday": "星期四",
-      "time": "8:00-10:00",
-      "course": "陈柯澔九点",
+      "time": "10:10-12:10",
+      "course": "黄恺",
       "kind": "一对一"
     },
     {
@@ -90,6 +76,13 @@
       "weekday": "星期四",
       "time": "13:30-15:30",
       "course": "黄锴",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "星期四",
+      "time": "15:30-17:30",
+      "course": "陈柯澔",
       "kind": "一对一"
     },
     {
@@ -146,8 +139,8 @@
     {
       "date": "2026-12-06",
       "weekday": "星期日",
-      "count": 4,
-      "money": 906.68
+      "count": 3,
+      "money": 696.68
     },
     {
       "date": "2026-12-08",
