@@ -1,17 +1,17 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-11 22:20",
+  "updated": "2026-12-12 12:48",
   "month_total": 14269.55,
   "month": {
     "year": 2026,
     "month": 12,
     "total_hours": 66,
     "total_money": 14269.55,
-    "done_hours": 21,
-    "done_money": 4588.18,
+    "done_hours": 26,
+    "done_money": 5594.03,
     "base_salary": 1600.0,
     "total_income": 15869.55,
-    "done_income": 6188.18,
+    "done_income": 7194.03,
     "band": {
       "count": 8,
       "money": 1440.0,
@@ -29,27 +29,6 @@
     }
   },
   "courses": [
-    {
-      "date": "2026-12-11",
-      "weekday": "星期五",
-      "time": "13:30-15:30",
-      "course": "黄锴",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "星期五",
-      "time": "15:30-17:30",
-      "course": "陈柯澔",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-11",
-      "weekday": "星期五",
-      "time": "19:30-21:30",
-      "course": "徐瑾涵",
-      "kind": "一对一"
-    },
     {
       "date": "2026-12-12",
       "weekday": "星期六",
@@ -140,15 +119,30 @@
       "time": "15:30-17:30",
       "course": "陈柯澔",
       "kind": "一对一"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "time": "13:30-15:30",
+      "course": "黄锴",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "time": "15:30-17:30",
+      "course": "陈柯澔",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "time": "19:30-21:30",
+      "course": "徐瑾涵",
+      "kind": "一对一"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-11",
-      "weekday": "星期五",
-      "count": 3,
-      "money": 654.68
-    },
     {
       "date": "2026-12-12",
       "weekday": "星期六",
@@ -172,6 +166,12 @@
       "weekday": "星期四",
       "count": 2,
       "money": 439.08
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "星期五",
+      "count": 3,
+      "money": 654.68
     }
   ]
 }
