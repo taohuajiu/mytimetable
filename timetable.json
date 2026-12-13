@@ -1,26 +1,26 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-13 14:35",
-  "month_total": 14059.55,
+  "updated": "2026-12-13 16:45",
+  "month_total": 13519.55,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 65,
-    "total_money": 14059.55,
-    "done_hours": 29,
-    "done_money": 6290.7,
+    "total_hours": 62,
+    "total_money": 13519.55,
+    "done_hours": 28,
+    "done_money": 6110.7,
     "base_salary": 1600.0,
-    "total_income": 15659.55,
-    "done_income": 7890.7,
+    "total_income": 15119.55,
+    "done_income": 7710.7,
     "band": {
       "count": 8,
       "money": 1440.0,
       "rate": 180.0
     },
     "one": {
-      "count": 57,
-      "money": 12619.55,
-      "rate": 221.4
+      "count": 54,
+      "money": 12079.55,
+      "rate": 223.7
     },
     "trial": {
       "count": 0,
@@ -61,14 +61,14 @@
       "date": "2026-12-16",
       "weekday": "星期三",
       "time": "10:10-12:10",
-      "course": "黄恺",
+      "course": "黄楷",
       "kind": "一对一"
     },
     {
       "date": "2026-12-17",
       "weekday": "星期四",
       "time": "13:30-15:30",
-      "course": "黄锴",
+      "course": "黄楷",
       "kind": "一对一"
     },
     {
@@ -82,7 +82,7 @@
       "date": "2026-12-18",
       "weekday": "星期五",
       "time": "13:30-15:30",
-      "course": "黄锴",
+      "course": "黄楷",
       "kind": "一对一"
     },
     {
@@ -112,13 +112,6 @@
       "time": "10:10-12:10",
       "course": "高二数学班-A1",
       "kind": "班课"
-    },
-    {
-      "date": "2026-12-19",
-      "weekday": "星期六",
-      "time": "13:30-15:30",
-      "course": "唐莎",
-      "kind": "一对一"
     },
     {
       "date": "2026-12-19",
@@ -163,8 +156,8 @@
     {
       "date": "2026-12-19",
       "weekday": "星期六",
-      "count": 5,
-      "money": 1005.85
+      "count": 4,
+      "money": 825.85
     }
   ]
 }
