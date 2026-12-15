@@ -1,17 +1,17 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-15 16:37",
+  "updated": "2026-12-16 00:39",
   "month_total": 13519.55,
   "month": {
     "year": 2026,
     "month": 12,
     "total_hours": 62,
     "total_money": 13519.55,
-    "done_hours": 28,
-    "done_money": 6110.7,
+    "done_hours": 30,
+    "done_money": 6549.78,
     "base_salary": 1600.0,
     "total_income": 15119.55,
-    "done_income": 7710.7,
+    "done_income": 8149.78,
     "band": {
       "count": 8,
       "money": 1440.0,
