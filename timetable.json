@@ -1,26 +1,26 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-16 00:39",
-  "month_total": 13519.55,
+  "updated": "2026-12-17 11:00",
+  "month_total": 13309.55,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 62,
-    "total_money": 13519.55,
-    "done_hours": 30,
-    "done_money": 6549.78,
+    "total_hours": 61,
+    "total_money": 13309.55,
+    "done_hours": 31,
+    "done_money": 6778.85,
     "base_salary": 1600.0,
-    "total_income": 15119.55,
-    "done_income": 8149.78,
+    "total_income": 14909.55,
+    "done_income": 8378.85,
     "band": {
       "count": 8,
       "money": 1440.0,
       "rate": 180.0
     },
     "one": {
-      "count": 54,
-      "money": 12079.55,
-      "rate": 223.7
+      "count": 53,
+      "money": 11869.55,
+      "rate": 223.95
     },
     "trial": {
       "count": 0,
@@ -29,20 +29,6 @@
     }
   },
   "courses": [
-    {
-      "date": "2026-12-16",
-      "weekday": "星期三",
-      "time": "8:00-10:00",
-      "course": "陈柯澔",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-16",
-      "weekday": "星期三",
-      "time": "10:10-12:10",
-      "course": "黄楷",
-      "kind": "一对一"
-    },
     {
       "date": "2026-12-17",
       "weekday": "星期四",
@@ -133,15 +119,23 @@
       "time": "15:30-17:30",
       "course": "赵誉超",
       "kind": "一对一"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "time": "8:00-10:00",
+      "course": "陈柯澔",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "time": "10:10-12:10",
+      "course": "黄楷",
+      "kind": "一对一"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-16",
-      "weekday": "星期三",
-      "count": 2,
-      "money": 439.08
-    },
     {
       "date": "2026-12-17",
       "weekday": "星期四",
@@ -165,6 +159,12 @@
       "weekday": "星期日",
       "count": 4,
       "money": 906.68
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "星期三",
+      "count": 2,
+      "money": 439.08
     }
   ]
 }
