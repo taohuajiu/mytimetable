@@ -1,26 +1,26 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-18 19:44",
-  "month_total": 12679.55,
+  "updated": "2026-12-19 09:58",
+  "month_total": 12469.55,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 58,
-    "total_money": 12679.55,
-    "done_hours": 32,
-    "done_money": 7013.53,
+    "total_hours": 57,
+    "total_money": 12469.55,
+    "done_hours": 35,
+    "done_money": 7629.38,
     "base_salary": 1600.0,
-    "total_income": 14279.55,
-    "done_income": 8613.53,
+    "total_income": 14069.55,
+    "done_income": 9229.38,
     "band": {
       "count": 8,
       "money": 1440.0,
       "rate": 180.0
     },
     "one": {
-      "count": 50,
-      "money": 11239.55,
-      "rate": 224.79
+      "count": 49,
+      "money": 11029.55,
+      "rate": 225.09
     },
     "trial": {
       "count": 0,
@@ -29,20 +29,6 @@
     }
   },
   "courses": [
-    {
-      "date": "2026-12-18",
-      "weekday": "星期五",
-      "time": "15:30-17:30",
-      "course": "陈柯澔",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-18",
-      "weekday": "星期五",
-      "time": "19:30-21:30",
-      "course": "徐瑾涵",
-      "kind": "一对一"
-    },
     {
       "date": "2026-12-19",
       "weekday": "星期六",
@@ -69,13 +55,6 @@
       "weekday": "星期日",
       "time": "8:00-10:00",
       "course": "陈柯澔",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-20",
-      "weekday": "星期日",
-      "time": "10:10-12:10",
-      "course": "黄楷",
       "kind": "一对一"
     },
     {
@@ -119,15 +98,30 @@
       "time": "15:30-17:30",
       "course": "陈柯澔",
       "kind": "一对一"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "time": "13:30-15:30",
+      "course": "黄楷",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "time": "15:30-17:30",
+      "course": "陈柯澔",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "time": "19:30-21:30",
+      "course": "徐瑾涵",
+      "kind": "一对一"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-18",
-      "weekday": "星期五",
-      "count": 2,
-      "money": 444.68
-    },
     {
       "date": "2026-12-19",
       "weekday": "星期六",
@@ -137,8 +131,8 @@
     {
       "date": "2026-12-20",
       "weekday": "星期日",
-      "count": 4,
-      "money": 906.68
+      "count": 3,
+      "money": 696.68
     },
     {
       "date": "2026-12-23",
@@ -151,6 +145,12 @@
       "weekday": "星期四",
       "count": 2,
       "money": 439.08
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "星期五",
+      "count": 3,
+      "money": 654.68
     }
   ]
 }
