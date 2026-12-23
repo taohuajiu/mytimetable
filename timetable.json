@@ -1,16 +1,16 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-22 13:14",
-  "month_total": 12469.55,
+  "updated": "2026-12-23 10:35",
+  "month_total": 11820.48,
   "month": {
     "year": 2026,
     "month": 12,
-    "total_hours": 57,
-    "total_money": 12469.55,
+    "total_hours": 54,
+    "total_money": 11820.48,
     "done_hours": 38,
     "done_money": 8326.05,
     "base_salary": 1600.0,
-    "total_income": 14069.55,
+    "total_income": 13420.48,
     "done_income": 9926.05,
     "band": {
       "count": 8,
@@ -18,9 +18,9 @@
       "rate": 180.0
     },
     "one": {
-      "count": 49,
-      "money": 11029.55,
-      "rate": 225.09
+      "count": 46,
+      "money": 10380.48,
+      "rate": 225.66
     },
     "trial": {
       "count": 0,
@@ -34,20 +34,6 @@
       "weekday": "星期三",
       "time": "8:00-10:00",
       "course": "陈柯澔",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-23",
-      "weekday": "星期三",
-      "time": "10:10-12:10",
-      "course": "黄楷",
-      "kind": "一对一"
-    },
-    {
-      "date": "2026-12-24",
-      "weekday": "星期四",
-      "time": "13:30-15:30",
-      "course": "黄楷",
       "kind": "一对一"
     },
     {
@@ -139,14 +125,14 @@
     {
       "date": "2026-12-23",
       "weekday": "星期三",
-      "count": 2,
-      "money": 439.08
+      "count": 1,
+      "money": 229.08
     },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
-      "count": 2,
-      "money": 439.08
+      "count": 1,
+      "money": 229.08
     },
     {
       "date": "2026-12-25",
