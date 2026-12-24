@@ -1,17 +1,17 @@
 {
   "name": "段锋杰",
-  "updated": "2026-12-23 11:15",
+  "updated": "2026-12-24 11:07",
   "month_total": 11820.48,
   "month": {
     "year": 2026,
     "month": 12,
     "total_hours": 54,
     "total_money": 11820.48,
-    "done_hours": 38,
-    "done_money": 8326.05,
+    "done_hours": 39,
+    "done_money": 8555.13,
     "base_salary": 1600.0,
     "total_income": 13420.48,
-    "done_income": 9926.05,
+    "done_income": 10155.13,
     "band": {
       "count": 8,
       "money": 1440.0,
@@ -29,13 +29,6 @@
     }
   },
   "courses": [
-    {
-      "date": "2026-12-23",
-      "weekday": "星期三",
-      "time": "8:00-10:00",
-      "course": "陈柯澔",
-      "kind": "一对一"
-    },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
@@ -119,15 +112,23 @@
       "time": "15:30-17:30",
       "course": "赵誉超",
       "kind": "一对一"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "time": "8:00-10:00",
+      "course": "陈柯澔",
+      "kind": "一对一"
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "time": "10:10-12:10",
+      "course": "黄楷",
+      "kind": "一对一"
     }
   ],
   "days": [
-    {
-      "date": "2026-12-23",
-      "weekday": "星期三",
-      "count": 1,
-      "money": 229.08
-    },
     {
       "date": "2026-12-24",
       "weekday": "星期四",
@@ -151,6 +152,12 @@
       "weekday": "星期日",
       "count": 4,
       "money": 906.68
+    },
+    {
+      "date": "2026-12-30",
+      "weekday": "星期三",
+      "count": 2,
+      "money": 439.08
     }
   ]
 }
